@@ -1,0 +1,12 @@
+{
+  "root": "src",
+  "source": ["**/*.js", "**/*.html"],
+  "exclude": ["locales/**", "**/*.test.js"],
+  "locales": {
+    "en": "locales/en.js",
+    "ru": "locales/ru.js"
+  },
+  "base": "en",
+  "allowUnused": ["meta.*"],
+  "ignoreKeys": ["debug.*"]
+}

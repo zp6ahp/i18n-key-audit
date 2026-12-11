@@ -1,0 +1,43 @@
+{
+  "name": "i18n-key-audit",
+  "version": "0.1.0",
+  "description": "Find missing, orphaned and duplicate i18n keys in JS/HTML projects.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "i18n-audit": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./cli": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "i18n",
+    "translation",
+    "audit",
+    "lint",
+    "cli",
+    "javascript",
+    "html"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zp6ahp/i18n-key-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zp6ahp/i18n-key-audit/issues"
+  },
+  "homepage": "https://github.com/zp6ahp/i18n-key-audit#readme"
+}
